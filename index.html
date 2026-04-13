@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sample Set | AI Voice Bots for B2B</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Inter', sans-serif; }
+        .glass-nav { background: rgba(255, 255, 255, 0.85); backdrop-filter: blur(12px); border-bottom: 1px solid rgba(0,0,0,0.05); }
+        .parallax { background-attachment: fixed; background-position: center; background-repeat: no-repeat; background-size: cover; }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-900 overflow-x-hidden">
+
+    <nav class="fixed w-full z-50 glass-nav transition-all duration-300">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <div class="flex-shrink-0 cursor-pointer text-2xl font-bold text-blue-900" onclick="window.scrollTo(0,0)">
+                    Sample Set
+                </div>
+                <div class="hidden md:flex space-x-8">
+                    <a href="#industries" class="text-slate-600 hover:text-blue-600 font-medium">Industries</a>
+                    <a href="#tech-moat" class="text-slate-600 hover:text-blue-600 font-medium">Technology</a>
+                    <a href="#integrations" class="text-slate-600 hover:text-blue-600 font-medium">Integrations</a>
+                </div>
+                <div>
+                    <a href="#final-cta" class="bg-blue-600 text-white px-6 py-2.5 rounded-md font-semibold hover:bg-blue-700 transition shadow-lg shadow-blue-500/30">Try Live Demo</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <header class="pt-32 pb-20 lg:pt-48 lg:pb-32 px-4 max-w-7xl mx-auto flex flex-col lg:flex-row items-center gap-12">
+        <div class="lg:w-1/2 space-y-8">
+            <h1 class="text-5xl lg:text-6xl font-bold leading-tight text-slate-900">
+                Stop Losing Revenue to <span class="text-transparent bg-clip-text bg-gradient-to-r from-blue-600 to-cyan-500">Missed Calls</span> and Inefficient Call Centers.
+            </h1>
+            <p class="text-xl text-slate-600 leading-relaxed">
+                Sample Set deploys domain-trained AI voice bots that handle complex queries in 40+ regional languages.
+            </p>
+            <div class="bg-blue-50 border border-blue-100 p-4 rounded-lg inline-block">
+                <p class="text-sm font-semibold text-blue-900">Trusted by Tata Mutual Fund (55% cost reduction) & Dr. Batra's (4X appointment growth).</p>
+            </div>
+            
+            <div class="flex flex-col sm:flex-row gap-4 mt-8">
+                <div class="flex-1 flex shadow-sm rounded-md overflow-hidden">
+                    <input type="tel" placeholder="Enter Mobile Number" class="w-full px-4 py-3 border border-slate-300 focus:outline-none focus:ring-2 focus:ring-blue-500">
+                    <button class="bg-slate-900 text-white px-6 py-3 font-semibold hover:bg-slate-800 transition whitespace-nowrap">Call Me Now</button>
+                </div>
+            </div>
+            <p class="text-xs text-slate-500">Experience our NBFC, Healthcare, or D2C bot live on your phone in seconds.</p>
+            
+            <div class="pt-4 border-t border-slate-200">
+                <button onclick="document.getElementById('video-modal').classList.remove('hidden')" class="flex items-center text-blue-600 font-semibold hover:text-blue-800 transition">
+                    <span class="bg-blue-100 p-2 rounded-full mr-3">▶</span> Watch 2-Min Live Demo
+                </button>
+            </div>
+        </div>
+        <div class="lg:w-1/2 w-full bg-slate-200 rounded-2xl aspect-video relative overflow-hidden shadow-2xl border border-slate-300 flex items-center justify-center">
+            <p class="text-slate-500 font-medium">High-Fidelity Dashboard/Bot Interaction Visual</p>
+        </div>
+    </header>
+
+    <div id="video-modal" class="hidden fixed inset-0 z-[100] bg-slate-900/95 backdrop-blur-sm flex items-center justify-center p-4">
+        <div class="w-full max-w-4xl bg-black rounded-lg overflow-hidden relative aspect-video">
+            <button onclick="document.getElementById('video-modal').classList.add('hidden')" class="absolute top-4 right-4 text-white hover:text-gray-300 z-10 text-xl font-bold">&times; Close</button>
+            <div class="w-full h-full flex items-center justify-center text-white border border-gray-700">
+                [ Live Demo Video Player ]
+            </div>
+        </div>
+    </div>
+
+    <section id="industries" class="py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-4">
+            <h2 class="text-3xl font-bold text-center mb-12">Built for the Complexity of Your Industry</h2>
+            
+            <div class="flex flex-wrap justify-center gap-4 mb-12">
+                <button onclick="switchTab('hospital')" id="tab-hospital" class="px-6 py-3 rounded-full font-semibold bg-blue-600 text-white transition tab-btn">🏥 Hospitals & Clinics</button>
+                <button onclick="switchTab('nbfc')" id="tab-nbfc" class="px-6 py-3 rounded-full font-semibold bg-slate-100 text-slate-600 hover:bg-slate-200 transition tab-btn">🏦 NBFC & Finance</button>
+                <button onclick="switchTab('d2c')" id="tab-d2c" class="px-6 py-3 rounded-full font-semibold bg-slate-100 text-slate-600 hover:bg-slate-200 transition tab-btn">🛍️ D2C & Retail</button>
+            </div>
+
+            <div class="max-w-3xl mx-auto bg-slate-50 border border-slate-100 rounded-2xl p-10 shadow-lg text-center transition-opacity duration-300" id="content-hospital">
+                <h3 class="text-3xl font-bold text-slate-900 mb-4">Cure Call Drop Rates & Missed Appointments.</h3>
+                <p class="text-lg text-slate-600 mb-8">How Sample Set drove 4X growth in lead-to-appointment bookings for Dr. Batra’s.</p>
+                <a href="#" class="inline-block bg-white border-2 border-slate-200 text-slate-900 font-semibold px-8 py-3 rounded-md hover:border-blue-600 hover:text-blue-600 transition">Read the Healthcare Case Study →</a>
+            </div>
+
+            <div class="hidden max-w-3xl mx-auto bg-slate-50 border border-slate-100 rounded-2xl p-10 shadow-lg text-center" id="content-nbfc">
+                <h3 class="text-3xl font-bold text-slate-900 mb-4">Scale Collections & Sales Without Scaling Headcount.</h3>
+                <p class="text-lg text-slate-600 mb-8">Discover how we slashed operational call center costs by 55% for Tata Mutual Fund.</p>
+                <a href="#" class="inline-block bg-white border-2 border-slate-200 text-slate-900 font-semibold px-8 py-3 rounded-md hover:border-blue-600 hover:text-blue-600 transition">Read the NBFC Case Study →</a>
+            </div>
+
+            <div class="hidden max-w-3xl mx-auto bg-slate-50 border border-slate-100 rounded-2xl p-10 shadow-lg text-center" id="content-d2c">
+                <h3 class="text-3xl font-bold text-slate-900 mb-4">24/7 Support & Instant Root Cause Analytics.</h3>
+                <p class="text-lg text-slate-600 mb-8">Never miss a customer call again, with multilingual bots that analyze sentiment in real-time.</p>
+                <a href="#" class="inline-block bg-white border-2 border-slate-200 text-slate-900 font-semibold px-8 py-3 rounded-md hover:border-blue-600 hover:text-blue-600 transition">Explore D2C Solutions →</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="tech-moat" class="py-24 bg-slate-900 text-white">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="text-center mb-16">
+                <p class="text-blue-400 font-bold tracking-widest text-sm mb-3 uppercase">The Sample Set Advantage</p>
+                <h2 class="text-4xl font-bold">Built for Edge Cases. Engineered for Scale.</h2>
+            </div>
+            
+            <div class="grid md:grid-cols-2 gap-12">
+                <div class="bg-slate-800 p-8 rounded-xl border border-slate-700">
+                    <div class="text-blue-400 text-3xl mb-4">🎯</div>
+                    <h3 class="text-xl font-bold mb-3">Domain-Trained Precision</h3>
+                    <p class="text-slate-400 leading-relaxed">Generic AI breaks on edge cases. Trained deeply on Healthcare, Finance, and D2C data, Sample Set fluently navigates complex, unpredictable queries that force other bots to fail.</p>
+                </div>
+                <div class="bg-slate-800 p-8 rounded-xl border border-slate-700">
+                    <div class="text-blue-400 text-3xl mb-4">🛡️</div>
+                    <h3 class="text-xl font-bold mb-3">Bulletproof Business Continuity</h3>
+                    <p class="text-slate-400 leading-relaxed">We guarantee 24x7 availability with infinite concurrency. Whether your campaign drives 10 calls or 10,000 simultaneously, every customer is answered instantly.</p>
+                </div>
+                <div class="bg-slate-800 p-8 rounded-xl border border-slate-700">
+                    <div class="text-blue-400 text-3xl mb-4">🌍</div>
+                    <h3 class="text-xl font-bold mb-3">The Multilingual Empathy Engine</h3>
+                    <p class="text-slate-400 leading-relaxed">We bridge the trust gap with hyper-realistic voice models fluent in English, Hindi, and 40+ regional Indian languages, adapting tone for sensitive inquiries.</p>
+                </div>
+                <div class="bg-slate-800 p-8 rounded-xl border border-slate-700">
+                    <div class="text-blue-400 text-3xl mb-4">🧠</div>
+                    <h3 class="text-xl font-bold mb-3">Deep Post-Call Intelligence</h3>
+                    <p class="text-slate-400 leading-relaxed">Sample Set transforms raw audio into actionable backend data, instantly mapping caller intent and generating detailed Root Cause Analysis (RCA) documentation for leadership.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-24 bg-slate-50 border-b border-slate-200">
+        <div class="max-w-5xl mx-auto px-4">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl font-bold mb-4">Calculate Your Operational Savings</h2>
+                <p class="text-slate-600">Adjust the variables below to see projected ROI instantly.</p>
+            </div>
+            
+            <div class="bg-white p-8 md:p-12 rounded-2xl shadow-xl border border-slate-100 flex flex-col md:flex-row gap-12">
+                <div class="flex-1 space-y-8">
+                    <div>
+                        <label class="block text-sm font-semibold text-slate-700 mb-2">Industry Sector</label>
+                        <select class="w-full border-slate-300 rounded-md shadow-sm focus:ring-blue-500 focus:border-blue-500 p-3 bg-slate-50 border">
+                            <option>Healthcare</option>
+                            <option>NBFC</option>
+                            <option>D2C</option>
+                            <option>Real Estate</option>
+                        </select>
+                    </div>
+                    <div>
+                        <label class="block text-sm font-semibold text-slate-700 mb-2">Monthly Call Volume</label>
+                        <input type="range" min="1000" max="100000" value="10000" class="w-full h-2 bg-slate-200 rounded-lg appearance-none cursor-pointer">
+                        <div class="flex justify-between text-xs text-slate-500 mt-2"><span>1,000</span><span>100,000+</span></div>
+                    </div>
+                    <div>
+                        <label class="block text-sm font-semibold text-slate-700 mb-2">Current Cost Per Agent (₹)</label>
+                        <input type="range" min="15000" max="50000" value="25000" class="w-full h-2 bg-slate-200 rounded-lg appearance-none cursor-pointer">
+                    </div>
+                </div>
+                <div class="md:w-1/3 bg-blue-600 rounded-xl p-8 text-white flex flex-col justify-center text-center">
+                    <p class="text-blue-200 font-medium mb-2">Estimated Monthly Savings</p>
+                    <h4 class="text-4xl font-bold mb-4">₹4,25,000</h4>
+                    <p class="text-sm text-blue-100 mb-6">Based on a 60% automation rate.</p>
+                    <button class="bg-white text-blue-900 py-3 rounded-md font-bold hover:bg-slate-100 transition">Get Detailed ROI Report</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-24 bg-white relative overflow-hidden">
+        <div class="max-w-7xl mx-auto px-4 flex flex-col lg:flex-row items-center gap-16">
+            <div class="lg:w-1/2">
+                <p class="text-blue-600 font-bold tracking-widest text-sm mb-3 uppercase">Post-Call Analytics</p>
+                <h2 class="text-4xl font-bold mb-6 text-slate-900">See Every Conversation. Understand Every Intent.</h2>
+                <p class="text-lg text-slate-600 mb-8 leading-relaxed">
+                    Making the call is only half the battle. Sample Set’s analytics engine transforms raw audio into boardroom-level insights. Monitor campaign health, categorize intent, and automatically generate RCA documents for unresolvable queries to fix fulfillment gaps fast.
+                </p>
+                <ul class="space-y-4">
+                    <li class="flex items-center text-slate-700 font-semibold"><span class="mr-3 text-2xl">📊</span> Real-Time Sentiment Analysis</li>
+                    <li class="flex items-center text-slate-700 font-semibold"><span class="mr-3 text-2xl">🎯</span> Automated Intent Mapping</li>
+                    <li class="flex items-center text-slate-700 font-semibold"><span class="mr-3 text-2xl">📄</span> Instant RCA Documentation</li>
+                </ul>
+            </div>
+            <div class="lg:w-1/2 relative">
+                <div class="bg-slate-100 rounded-xl border border-slate-200 h-96 shadow-2xl relative z-10 flex items-center justify-center overflow-hidden">
+                    <div class="absolute inset-0 bg-gradient-to-br from-blue-50 to-slate-100 opacity-50"></div>
+                    <p class="text-slate-400 font-bold text-center px-4 relative z-20">Layered Dashboard UI Graphic Here<br><span class="text-sm font-normal">Showing Intent Mapping & RCA Generation</span></p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="integrations" class="py-24 bg-slate-50 border-t border-slate-200">
+        <div class="max-w-7xl mx-auto px-4 text-center">
+            <p class="text-blue-600 font-bold tracking-widest text-sm mb-3 uppercase">Seamless Deployment</p>
+            <h2 class="text-3xl font-bold mb-6 text-slate-900">Deploys in Days. Integrates in Minutes.</h2>
+            <p class="text-lg text-slate-600 mb-12 max-w-2xl mx-auto">
+                No complex migrations. No IT bottlenecks. Sample Set plugs directly into your existing CRM. Your workflows remain uninterrupted—they just get infinitely faster.
+            </p>
+            
+            <div class="flex flex-wrap justify-center items-center gap-8 opacity-70">
+                <div class="text-xl font-bold text-slate-400 bg-white px-6 py-4 rounded-lg shadow-sm border border-slate-100">Salesforce</div>
+                <div class="text-xl font-bold text-slate-400 bg-white px-6 py-4 rounded-lg shadow-sm border border-slate-100">HubSpot</div>
+                <div class="text-xl font-bold text-slate-400 bg-white px-6 py-4 rounded-lg shadow-sm border border-slate-100">Zoho</div>
+                <div class="text-xl font-bold text-slate-400 bg-white px-6 py-4 rounded-lg shadow-sm border border-slate-100">LeadSquared</div>
+                <div class="text-xl font-bold text-slate-400 bg-white px-6 py-4 rounded-lg shadow-sm border border-slate-100">Zendesk</div>
+                <div class="text-xl font-bold text-slate-400 bg-white px-6 py-4 rounded-lg shadow-sm border border-slate-100">Custom REST API</div>
+            </div>
+        </div>
+    </section>
+
+    <section id="final-cta" class="py-24 bg-blue-900 text-white">
+        <div class="max-w-4xl mx-auto px-4 text-center">
+            <h2 class="text-4xl md:text-5xl font-bold mb-6">Stop Imagining. Start Listening.</h2>
+            <p class="text-xl text-blue-200 mb-10">Enter your number to experience a live outbound demo instantly.</p>
+            
+            <div class="flex flex-col md:flex-row justify-center items-center gap-4 max-w-2xl mx-auto mb-8">
+                <select class="w-full md:w-auto px-4 py-4 rounded-md text-slate-900 focus:outline-none focus:ring-2 focus:ring-blue-400">
+                    <option>Healthcare Demo</option>
+                    <option>NBFC Demo</option>
+                    <option>D2C Demo</option>
+                </select>
+                <input type="tel" placeholder="Enter Mobile Number" class="w-full px-4 py-4 rounded-md text-slate-900 focus:outline-none focus:ring-2 focus:ring-blue-400">
+                <button class="w-full md:w-auto bg-cyan-500 text-slate-900 font-bold px-8 py-4 rounded-md hover:bg-cyan-400 transition whitespace-nowrap">TRIGGER LIVE CALL</button>
+            </div>
+            
+            <p class="text-blue-300">
+                Want to talk to a human instead? <a href="#" class="text-white underline font-semibold hover:text-cyan-300 transition">Book a Strategy Session</a>
+            </p>
+        </div>
+    </section>
+
+    <footer class="bg-slate-950 py-12 text-slate-400 border-t border-slate-800">
+        <div class="max-w-7xl mx-auto px-4 flex flex-col md:flex-row justify-between items-center gap-6">
+            <div class="text-2xl font-bold text-white">Sample Set</div>
+            <div class="flex flex-wrap justify-center gap-6">
+                <a href="#" class="hover:text-white transition">Healthcare</a>
+                <a href="#" class="hover:text-white transition">NBFC</a>
+                <a href="#" class="hover:text-white transition">D2C</a>
+                <a href="#" class="hover:text-white transition">Privacy Policy</a>
+                <a href="#" class="hover:text-white transition">Terms of Service</a>
+            </div>
+            <div>
+                <a href="#" class="text-slate-400 hover:text-white transition text-xl">in</a>
+            </div>
+        </div>
+        <div class="text-center mt-8 text-sm opacity-50">
+            &copy; 2026 Sample Set. All rights reserved.
+        </div>
+    </footer>
+
+    <script>
+        function switchTab(tabId) {
+            // Hide all content blocks
+            document.getElementById('content-hospital').classList.add('hidden');
+            document.getElementById('content-nbfc').classList.add('hidden');
+            document.getElementById('content-d2c').classList.add('hidden');
+            
+            // Reset button styles
+            const buttons = document.querySelectorAll('.tab-btn');
+            buttons.forEach(btn => {
+                btn.classList.remove('bg-blue-600', 'text-white');
+                btn.classList.add('bg-slate-100', 'text-slate-600');
+            });
+
+            // Show selected content and highlight active button
+            document.getElementById('content-' + tabId).classList.remove('hidden');
+            const activeBtn = document.getElementById('tab-' + tabId);
+            activeBtn.classList.remove('bg-slate-100', 'text-slate-600');
+            activeBtn.classList.add('bg-blue-600', 'text-white');
+        }
+    </script>
+</body>
+</html>
